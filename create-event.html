@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://your-font-host.com/fk-grotesk-neue.css">
+    <link rel="stylesheet" href="Styles/event-website.css">
+    <link rel="stylesheet" href="Styles/create-an-event.css">
+    <title>Create an Event</title>
+</head>
+<body>
+    <section class="container">
+        <div class="body-container">
+            <div class="nav-bar">
+                <div class="logo">
+                    <img src="Images/Actual Logo.svg" alt="logo">
+                </div>
+                <div class="navigation-links">
+                    <a href="#home">Home</a>
+                    <a href="#createanevent" class="active">Create an Event</a>
+                    <a href="browse-event.html">Browse Events</a>
+                    <a href="#calendar">Calendar</a>
+                </div>
+            </div>
+
+
+            
+            <section class="event-content-create">
+                    
+                <div class="form-container">
+                    <h2 class="h2">Create an event with Arcade</h2>
+                    <p class="para">Give your event a name, choose a date, and get ready to host</p>
+                        
+
+                    <form>
+                        <!-- Event Name -->
+                        <div class="form-field">
+                            <label for="event-name">What's the name of your event?</label>
+                            <input type="text" placeholder="Event Name" id="event-name-btn">
+                        </div>
+
+                        <!-- Event Date and Time -->
+                        <div class="form-field">
+                            <label>When does your event start and end?</label>
+                            <div class="date-time">
+                                <input type="date" id="calendar" placeholder="dd/mm/yy">
+                                <input type="time" id="time" placeholder="10:00AM">
+                                <input type="time" id="time" placeholder="2:00 PM">
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="form-field">
+                            <label for="location">Where is your event taking place?</label>
+                            <input type="text" placeholder="Event Location" id="location-btn">
+                        </div>
+
+                        <!-- Tickets -->
+                        <div class="form-field">
+                            <label for="tickets">How many tickets are available?</label>
+                            <input type="number" placeholder="0" id="tickets-btn">
+                        </div>
+
+                        <!-- Ticket Price -->
+                        <div class="form-field">
+                            <label for="ticket-price">What is the price per ticket?</label>
+                            <input type="number" placeholder="0.00" id="ticket-price-btn">
+                            <div class="toggle">
+                                <span>My tickets are free</span>
+                                <label class="switch">
+                                    <input type="checkbox">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="form-field">
+                            <label for="description">Describe your event</label>
+                            <textarea id="description" placeholder="Tell us more about your event"></textarea>
+                        </div>
+
+                        <!-- Button -->
+                        <a href="event-listing.html" class="btn">Create Event</a>
+                    </form>
+                </div>
+            </section>
+
+        </div>
+    </section>
+    
+</body>
+</html>

@@ -1,0 +1,169 @@
+/* Listing */
+/* Page Content */
+/* .page-content {
+  max-width: 1080px;
+  margin: 80px auto;
+  padding: 0 20px;
+} */
+
+.page-header {
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+    color: #161719;
+    font-family: "FK Grotesk Neue Trial";
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.breadcrumb{
+    margin-top: 4px;
+    color: #808080;
+    font-family: "FK Grotesk Neue Trial";
+    font-size: 14px;
+    font-weight: 500;   
+}
+
+.breadcrumb span.active {
+    color: #161719;
+    font-weight: 600;
+}
+
+
+
+
+/* Search Bar */
+.header-container {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 16px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 56px;
+    height: 40px;
+}
+
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px;
+    width: 512px;
+    height: 40px;
+    border: 1px solid #D5D7DA;
+    border-radius: 100px;
+}
+
+
+.search-box svg {
+  flex-shrink: 0;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0%;
+  width: 100%;
+  height: 40px;
+  font-size: 14px;
+  color: #333;
+}
+
+.search-box input::placeholder {
+  color: #9CA3AF;
+}
+
+
+
+.calendar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 12px 10px 12px;
+    background: white;
+    border: 1px solid #D5D7DA;
+    border-radius: 100px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 1px 2px 0 rgba(10, 13, 18, 0.05);
+}
+
+
+.icon {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+}
+
+
+
+.create-btn {
+  background-color: #161719;
+  width: 138px;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 100px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Table */
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.events-table thead {
+  background: #f8f7fa;
+}
+
+.events-table th,
+.events-table td {
+  padding: 14px 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.events-table td h3{
+  color: var(--Blue-Black-Gray-900, #181D27);
+  font-family: "FK Grotesk Neue Trial";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 20px; 
+}
+
+.events-table td p {
+  font-family:"fk grotesk neue trial";
+  font-size: 14px;
+  color: #535862;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 4px 0 0;
+}
+
+.td-font{
+  color: var(--Gray-600, #535862);
+  font-family: "FK Grotesk Neue Trial";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px; 
+}
+
+.events-table th {
+  font-family: "fk grotesk neue trial";
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 18px;
+  color: #292929;
+}

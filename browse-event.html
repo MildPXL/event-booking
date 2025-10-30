@@ -181,56 +181,7 @@
 
 
 
-    <script>
-        function toggleHeart(button) {
-            button.classList.toggle('active');
-            const heartIcon = button.querySelector('.heart-icon');
-            
-            
-            if (button.classList.contains('active')) {
-                heartIcon.setAttribute('fill', '#f87171');
-                heartIcon.setAttribute('stroke', '#f87171');
-    
-            } else {
-                heartIcon.setAttribute('fill', 'none');
-                heartIcon.setAttribute('stroke', 'currentColor');
-            }
-        }
-
-        // ====== NEW MODAL FUNCTIONS ======
-        function openModal() {
-            document.getElementById('modalOverlay').classList.add('show');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeModal() {
-            document.getElementById('modalOverlay').classList.remove('show');
-            document.body.style.overflow = 'auto';
-        }
-
-        function handleSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            
-            alert(`Reservation submitted!\nName: ${name}\nEmail: ${email}`);
-            closeModal();
-            
-            // Reset form
-            event.target.reset();
-        }
-
-        // Close modal when clicking outside
-        document.getElementById('modalOverlay').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeModal();
-            }
-        });
-
-        // Make all reserve buttons open the modal
-        document.querySelectorAll('.reserve-spot').forEach(btn => {
-            btn.addEventListener('click', openModal);
-        });
+    <script src="Scripts/browse-event.js">   
     </script>
 </body>
 

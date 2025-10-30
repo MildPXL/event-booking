@@ -1,0 +1,234 @@
+
+/* BROWSE EVENTS */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 58px;
+}
+
+.event-card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  /* box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); */
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.event-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.event-content {
+  width: 321px;
+  padding: 16px;
+}
+
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 5px;
+  }
+
+  .event-title {
+  font-family: "fk grotesk neue trial";
+  font-size: 18px;
+  font-weight: 700;
+  color: #101828;
+  flex: 1;
+  }
+
+  .arrow-icon {
+  width: 24px;
+  height: 24px;
+  margin-left: 4px;
+  flex-shrink: 0;
+  }
+
+  .event-datetime, .event-location {
+  font-size: 14px;
+  font-family: "fk grotesk neue trial";
+  color: #808080;
+  margin-bottom: 13px;
+  font-weight: 500;
+  }
+
+  .event-location {
+  margin-bottom: 24px;
+  }
+
+  .event-price {
+    font-family: "fk grotesk neue trial";
+  font-size: 14px;
+  font-weight: 700;
+  color: #161719;
+  margin-bottom: 24px;
+  }
+
+  .event-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  }
+
+
+@media (max-width: 640px) {
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+ }
+
+
+ /* ====== MODAL STYLES (NEW) ====== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.modal-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-content {
+  align-content: center;
+  background: #fff;
+  border-radius: 16px;
+  /* padding: 40px;
+  /*max-width: 480px;
+  width: 90%; */
+  width: 491px;
+  height: 508px;
+  position: relative;
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+}
+
+.modal-cnt{
+  padding: 40px;
+  align-items: center;
+}
+
+.modal-overlay.show .modal-content {
+  transform: scale(1);
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+.modal-title {
+  color: var(--Blue-Black-Gray-900, #181D27);
+  text-align: center;
+  font-family: "FK Grotesk Neue Trial";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.modal-date {
+ color: #161719;
+  font-family: "FK Grotesk Neue Trial";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  display: flex;
+  font-family: "fk grotesk neue trial";
+  font-size: 14px;
+  font-weight: 500;
+  color: #414651;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-group input {
+  padding: 0 10px;
+  background-color: #fafafa;
+  border: 1px solid #d5d7da;
+  height: 56px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.modal-reserve-btn {
+  width: 100%;
+  margin-top: 48px;
+  padding: 14px 24px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modal-reserve-btn:hover {
+  background: #333;
+}
